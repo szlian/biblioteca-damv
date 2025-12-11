@@ -1,0 +1,2 @@
+﻿C:\Users\isard\Desktop\biblioteca-damv\BibliotecaDemo\Program.cs
+C:\Users\isard\Desktop\biblioteca-damv\BibliotecaDemo\obj\Debug\net8.0\apphost.exe
